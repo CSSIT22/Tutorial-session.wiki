@@ -39,7 +39,7 @@ email: "tine@thistine.com"}
 
 ### Register user
 #### URL
-`GET /register`
+`POST /register`
 
 #### request body
 REQUEST BODY
